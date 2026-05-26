@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1> Image Gallery</h1>
+    <div class="buttons">
+        <button onClick="filterImages('all')">All</button>
+        <button onClick="filterImages('bird')">Birds</button>
+        <button onClick="filterImages('flower')">Flowers</button>
+        <button onClick="filterImages('car')">Cars</button>
+    </div>
+    <div class="gallery">
+        <img src="C:\Images\birds1.jpg" class="bird" alt="Bird1">
+        <img src="C:\Images\birds2.jpg" class="bird" alt="Bird2">
+        <img src="C:\Images\birds3.jpg" class="bird" alt="Bird3 ">
+        <img src="C:\Images\birds4.jpg " class="bird" alt="Bird4">
+
+        <img src="C:\Images\flowers1.jpg" class="flower" alt="Flower1">
+        <img src="C:\Images\flowers2.jpg" class="flower" alt="Flower2">
+        <img src="C:\Images\flowers3.jpg" class="flower" alt="Flower3 ">
+        <img src="C:\Images\flowers4.jpg " class="flower" alt="Flower4">
+
+        <img src="C:\Images\cars1.jpg" class="car" alt="Car1">
+        <img src="C:\Images\cars2.jpg" class="car" alt="Car2">
+        <img src="C:\Images\cars3.jpg" class="car" alt="Car3 ">
+        <img src="C:\Images\cars4.jpg " class="car" alt="Car4">
+    </div>
+    <div class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-image" src="" alt="">
+        <button class="prev"><</button>
+        <button class="next">></button></div>
+
+    <script src="script.js">
+    </script>
+</body>
+
+
+</html>
